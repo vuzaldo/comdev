@@ -2093,4 +2093,18 @@
 		<priority>-50</priority>
 		<mission_req>64</mission_req>
 	</event>
+	<event>
+		<id>6148</id>
+		<name>Hexbolt Obituary</name>
+		<desc>All cards are Hexed by 2. All Goblins gain Barrage and Daze equal to 15% of their base Health. 0-3D Goblins also gain Ward equal to their Delay + 7. In addition, all cards with Backlash have it evolved to Armor with the same value.</desc>
+		<banner_prefab>event_017_banner</banner_prefab>
+		<bundle>75</bundle>
+		<effect>
+			<bg_effect>210</bg_effect>
+		</effect>
+		<start_time>1793898000</start_time> <!-- Thursday, November 05, 2026 at 17:00:00 -->
+		<end_time>1798736400</end_time> <!-- Thursday, December 31, 2026 at 17:00:00 -->
+		<priority>-50</priority>
+		<mission_req>64</mission_req>
+	</event>
 </root>
