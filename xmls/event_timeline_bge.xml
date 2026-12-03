@@ -2107,4 +2107,18 @@
 		<priority>-50</priority>
 		<mission_req>64</mission_req>
 	</event>
+	<event>
+		<id>6149</id>
+		<name>Flaming Scales</name>
+		<desc>All Dragons gain Invisibility 3. 0-2D Dragons also gain 2 + 10% Scorch and 3-4D Dragons gain 15% Emberhide. % values gained on each skill are based on base Health.</desc>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<effect>
+			<bg_effect>163</bg_effect>
+		</effect>
+		<start_time>1796317200</start_time> <!-- Thursday, December 03, 2026 at 17:00:00 -->
+		<end_time>1801155600</end_time> <!-- Thursday, January 28, 2027 at 17:00:00 -->
+		<priority>-50</priority>
+		<mission_req>64</mission_req>
+	</event>
 </root>

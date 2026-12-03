@@ -131,7 +131,7 @@
 		<bundle>30</bundle>
 		<display_card id="6303" level="1"/>
 		<store_item>49</store_item>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
+		<start_time>1793898000</start_time> <!-- Thursday, 05 November 2026 -->
 		<end_duration>161280</end_duration> <!-- 112 Days -->
 		<hide_news>1</hide_news>
 		<priority>-45</priority>
@@ -145,125 +145,13 @@
 	<!-- 40001-: Old events removed. See old versions for archive. -->
 
 	<event>
-		<id>3997</id>
+		<id>3998</id>
 		<name>Special Event Mystery Package</name>
 		<store_item>3101</store_item>
 		<num_available>1</num_available>
 		<priority>48</priority>
-		<start_time>1792688400</start_time> <!-- Thursday, 22 October 2026 -->
+		<start_time>1798131600</start_time> <!-- Thursday, 24 December 2026 -->
 		<end_duration>20160</end_duration> <!-- 14 days -->
-	</event>
-
-	<!-- Event 147: ComDev Frog - Pharos Temple -->
-	<event>
-		<id>40027</id>
-		<name>Colossal Bundle</name>
-		<banner_prefab>Banner_GenericStore</banner_prefab>
-		<type>160</type>
-		<bundle_package>603</bundle_package>
-		<num_available>4</num_available>
-		<priority>30</priority>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
-		<end_duration>20160</end_duration> <!-- 14 days -->
-		<hide_news>1</hide_news>
-	</event>
-	<event>
-		<id>40028</id>
-		<name>Super Flask Sale</name>
-		<banner_prefab>frogsBanner</banner_prefab>
-		<bundle>25</bundle>
-		<portrait>essence_of_gold</portrait>
-		<type>120</type>
-		<bundle_package>604</bundle_package>
-		<num_available>240</num_available>
-		<priority>-35</priority>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
-		<end_duration>40320</end_duration> <!-- 28 days -->
-		<hide_news>1</hide_news>
-	</event>
-	<event>
-		<id>40029</id>
-		<name>Dual Shard Bundle</name>
-		<banner_prefab>frogsBanner</banner_prefab>
-		<bundle>25</bundle>
-		<type>150</type>
-		<bundle_package>624</bundle_package>
-		<num_available>4</num_available>
-		<priority>20</priority>
-		<start_time>1792688400</start_time> <!-- Thursday, 22 October 2026 -->
-		<end_duration>20160</end_duration> <!-- 14 days -->
-		<hide_news>1</hide_news>
-	</event>
-	<event>
-		<id>40030</id>
-		<name>Starter Set</name>
-		<banner_prefab>Banner_GenericStore</banner_prefab>
-		<bundle_package>644</bundle_package>
-		<num_available>1</num_available>
-		<priority>-34</priority>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
-		<end_duration>40320</end_duration> <!-- 28 days -->
-		<hide_news>1</hide_news>
-	</event>
-	<event>
-		<id>40031</id>
-		<name>Quad Premium Epic Deal!</name>
-		<banner_prefab>frogsBanner</banner_prefab>
-		<bundle>25</bundle>
-		<type>103</type>
-		<bundle_package>664</bundle_package>
-		<num_available>1</num_available>
-		<priority>35</priority>
-		<start_time>1791651600</start_time> <!-- Saturday, 10 October 2026 -->
-		<end_duration>2880</end_duration> <!-- 2 days -->
-	</event>
-	<event>
-		<id>40032</id>
-		<name>Quad Premium Epic Deal!</name>
-		<banner_prefab>frogsBanner</banner_prefab>
-		<bundle>25</bundle>
-		<type>103</type>
-		<bundle_package>664</bundle_package>
-		<num_available>1</num_available>
-		<priority>35</priority>
-		<start_time>1792256400</start_time> <!-- Saturday, 17 October 2026 -->
-		<end_duration>2880</end_duration> <!-- 2 days -->
-	</event>
-	<event>
-		<id>40033</id>
-		<name>Quad Premium Epic Deal!</name>
-		<banner_prefab>frogsBanner</banner_prefab>
-		<bundle>25</bundle>
-		<type>103</type>
-		<bundle_package>664</bundle_package>
-		<num_available>1</num_available>
-		<priority>35</priority>
-		<start_time>1792861200</start_time> <!-- Saturday, 24 October 2026 -->
-		<end_duration>2880</end_duration> <!-- 2 days -->
-	</event>
-	<event>
-		<id>40034</id>
-		<name>Quad Premium Epic Deal!</name>
-		<banner_prefab>frogsBanner</banner_prefab>
-		<bundle>25</bundle>
-		<type>103</type>
-		<bundle_package>664</bundle_package>
-		<num_available>1</num_available>
-		<priority>35</priority>
-		<start_time>1793466000</start_time> <!-- Saturday, 31 October 2026 -->
-		<end_duration>2880</end_duration> <!-- 2 days -->
-	</event>
-	<event>
-		<id>40035</id>
-		<name>Premium Flask Sale</name> <!-- Super Flask -->
-		<banner_prefab>Banner_GenericStore</banner_prefab>
-		<type>130</type>
-		<bundle_package>680</bundle_package>
-		<num_available>32</num_available>
-		<priority>45</priority>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
-		<end_duration>40320</end_duration> <!-- 28 days -->
-		<hide_news>1</hide_news>
 	</event>
 
 	<!-- Event 148: ComDev Goblin - Beetleton Bunker -->
@@ -374,6 +262,118 @@
 		<num_available>32</num_available>
 		<priority>45</priority>
 		<start_time>1793898000</start_time> <!-- Thursday, 05 November 2026 -->
+		<end_duration>40320</end_duration> <!-- 28 days -->
+		<hide_news>1</hide_news>
+	</event>
+
+	<!-- Event 149: ComDev Dragon - The Void Plane -->
+	<event>
+		<id>40045</id>
+		<name>Colossal Bundle</name>
+		<banner_prefab>Banner_GenericStore</banner_prefab>
+		<type>160</type>
+		<bundle_package>603</bundle_package>
+		<num_available>4</num_available>
+		<priority>30</priority>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
+		<end_duration>20160</end_duration> <!-- 14 days -->
+		<hide_news>1</hide_news>
+	</event>
+	<event>
+		<id>40046</id>
+		<name>Super Flask Sale</name>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<portrait>essence_of_gold</portrait>
+		<type>120</type>
+		<bundle_package>609</bundle_package>
+		<num_available>240</num_available>
+		<priority>-35</priority>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
+		<end_duration>40320</end_duration> <!-- 28 days -->
+		<hide_news>1</hide_news>
+	</event>
+	<event>
+		<id>40047</id>
+		<name>Dual Shard Bundle</name>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<type>150</type>
+		<bundle_package>629</bundle_package>
+		<num_available>4</num_available>
+		<priority>20</priority>
+		<start_time>1797526800</start_time> <!-- Thursday, 17 December 2026 -->
+		<end_duration>20160</end_duration> <!-- 14 days -->
+		<hide_news>1</hide_news>
+	</event>
+	<event>
+		<id>40048</id>
+		<name>Starter Set</name>
+		<banner_prefab>Banner_GenericStore</banner_prefab>
+		<bundle_package>649</bundle_package>
+		<num_available>1</num_available>
+		<priority>-34</priority>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
+		<end_duration>40320</end_duration> <!-- 28 days -->
+		<hide_news>1</hide_news>
+	</event>
+	<event>
+		<id>40049</id>
+		<name>Quad Premium Epic Deal!</name>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<type>103</type>
+		<bundle_package>669</bundle_package>
+		<num_available>1</num_available>
+		<priority>35</priority>
+		<start_time>1796490000</start_time> <!-- Saturday, 05 December 2026 -->
+		<end_duration>2880</end_duration> <!-- 2 days -->
+	</event>
+	<event>
+		<id>40050</id>
+		<name>Quad Premium Epic Deal!</name>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<type>103</type>
+		<bundle_package>669</bundle_package>
+		<num_available>1</num_available>
+		<priority>35</priority>
+		<start_time>1797094800</start_time> <!-- Saturday, 12 December 2026 -->
+		<end_duration>2880</end_duration> <!-- 2 days -->
+	</event>
+	<event>
+		<id>40051</id>
+		<name>Quad Premium Epic Deal!</name>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<type>103</type>
+		<bundle_package>669</bundle_package>
+		<num_available>1</num_available>
+		<priority>35</priority>
+		<start_time>1797699600</start_time> <!-- Saturday, 19 December 2026 -->
+		<end_duration>2880</end_duration> <!-- 2 days -->
+	</event>
+	<event>
+		<id>40052</id>
+		<name>Quad Premium Epic Deal!</name>
+		<banner_prefab>dragonBanner</banner_prefab>
+		<bundle>16</bundle>
+		<type>103</type>
+		<bundle_package>669</bundle_package>
+		<num_available>1</num_available>
+		<priority>35</priority>
+		<start_time>1798304400</start_time> <!-- Saturday, 26 December 2026 -->
+		<end_duration>2880</end_duration> <!-- 2 days -->
+	</event>
+	<event>
+		<id>40053</id>
+		<name>Premium Flask Sale</name> <!-- Super Flask -->
+		<banner_prefab>Banner_GenericStore</banner_prefab>
+		<type>130</type>
+		<bundle_package>680</bundle_package>
+		<num_available>32</num_available>
+		<priority>45</priority>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
 		<end_duration>40320</end_duration> <!-- 28 days -->
 		<hide_news>1</hide_news>
 	</event>
@@ -635,63 +635,62 @@
 		<hide_news>1</hide_news>
 	</event>
 
-	<!-- Event 147: ComDev Frog - Pharos Temple -->
+	<!-- Event 149: ComDev Dragon - The Void Plane -->
 	<event>
 		<id>9105</id>
-		<name>Pharos Temple Consolidation</name>
-		<desc>Countdown to the consolidation all the old Classic campaign nodes in Pharos Temple. Get your Mastery Stars before they disappear!</desc>
+		<name>The Void Plane Consolidation</name>
+		<desc>Countdown to the consolidation all the old Classic campaign nodes in The Void Plane. Get your Mastery Stars before they disappear!</desc>
 		<portrait>voidminions</portrait>
 		<banner_prefab>maintenance_Banner</banner_prefab>
 		<bundle>15</bundle>
 		<type>1</type>
-		<campaign>1136</campaign>
-		<campaign>1137</campaign>
-		<campaign>1138</campaign>
-		<campaign>1139</campaign>
-		<campaign>1140</campaign>
-		<campaign>1141</campaign>
-		<campaign>1296</campaign>
-		<campaign>1297</campaign>
-		<campaign>1357</campaign>
-		<campaign>1358</campaign>
-		<achievement_id>3264</achievement_id>
-		<achievement_id>3265</achievement_id>
-		<achievement_id>3266</achievement_id>
-		<achievement_id>3267</achievement_id>
-		<achievement_id>3268</achievement_id>
-		<achievement_id>3269</achievement_id>
-		<achievement_id>3270</achievement_id>
-		<achievement_id>3271</achievement_id>
-		<achievement_id>3272</achievement_id>
-		<achievement_id>3273</achievement_id>
-		<achievement_id>3274</achievement_id>
-		<achievement_id>3275</achievement_id>
-		<achievement_id>3276</achievement_id>
-		<achievement_id>3277</achievement_id>
-		<achievement_id>3278</achievement_id>
-		<achievement_id>3279</achievement_id>
-		<achievement_id>3280</achievement_id>
-		<achievement_id>3281</achievement_id>
-		<achievement_id>3282</achievement_id>
-		<achievement_id>3715</achievement_id>
-		<achievement_id>3716</achievement_id>
-		<achievement_id>3717</achievement_id>
-		<achievement_id>3718</achievement_id>
-		<achievement_id>3719</achievement_id>
-		<achievement_id>3720</achievement_id>
-		<achievement_id>3721</achievement_id>
-		<achievement_id>3922</achievement_id>
-		<achievement_id>3923</achievement_id>
-		<achievement_id>3924</achievement_id>
-		<achievement_id>3925</achievement_id>
-		<achievement_id>3926</achievement_id>
-		<achievement_id>3927</achievement_id>
-		<achievement_id>3928</achievement_id>
-		<achievement_id>3929</achievement_id>
-		<achievement_id>4005</achievement_id>
-		<achievement_id>4035</achievement_id>
-		<achievement_id>4062</achievement_id>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
+		<campaign>1124</campaign>
+		<campaign>1125</campaign>
+		<campaign>1126</campaign>
+		<campaign>1127</campaign>
+		<campaign>1128</campaign>
+		<campaign>1129</campaign>
+		<campaign>1326</campaign>
+		<campaign>1327</campaign>
+		<campaign>1337</campaign>
+		<campaign>1338</campaign>
+		<achievement_id>3225</achievement_id>
+		<achievement_id>3226</achievement_id>
+		<achievement_id>3227</achievement_id>
+		<achievement_id>3228</achievement_id>
+		<achievement_id>3229</achievement_id>
+		<achievement_id>3230</achievement_id>
+		<achievement_id>3231</achievement_id>
+		<achievement_id>3232</achievement_id>
+		<achievement_id>3233</achievement_id>
+		<achievement_id>3234</achievement_id>
+		<achievement_id>3235</achievement_id>
+		<achievement_id>3236</achievement_id>
+		<achievement_id>3237</achievement_id>
+		<achievement_id>3238</achievement_id>
+		<achievement_id>3239</achievement_id>
+		<achievement_id>3240</achievement_id>
+		<achievement_id>3241</achievement_id>
+		<achievement_id>3242</achievement_id>
+		<achievement_id>3243</achievement_id>
+		<achievement_id>3816</achievement_id>
+		<achievement_id>3817</achievement_id>
+		<achievement_id>3818</achievement_id>
+		<achievement_id>3819</achievement_id>
+		<achievement_id>3820</achievement_id>
+		<achievement_id>3821</achievement_id>
+		<achievement_id>3822</achievement_id>
+		<achievement_id>3844</achievement_id>
+		<achievement_id>3845</achievement_id>
+		<achievement_id>3846</achievement_id>
+		<achievement_id>3847</achievement_id>
+		<achievement_id>3848</achievement_id>
+		<achievement_id>3849</achievement_id>
+		<achievement_id>3850</achievement_id>
+		<achievement_id>4003</achievement_id>
+		<achievement_id>4048</achievement_id>
+		<achievement_id>4052</achievement_id>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
 		<end_duration>40320</end_duration> <!-- 28 days -->
 		<priority>-41</priority>
 		<hide_upcoming>1</hide_upcoming>
@@ -701,24 +700,6 @@
 	<!-- ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| -->
 	<!-- Global Timeline Post Consolidation Lightning Nodes ID 9124-9500 -->
 	<!-- ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||| -->
-
-	<!-- Event 147: ComDev Frog - Pharos Temple -->
-	<event>
-		<id>9147</id>
-		<name>Alyel Back in Time</name>
-		<desc>A time-limited campaign in Pharos Temple! Go with Alyel back in time.</desc>
-		<portrait>Portrait_RighteousBerserker</portrait>
-		<banner_prefab>event_024_banner</banner_prefab>
-		<bundle>92</bundle>
-		<type>1</type>
-		<campaign>10147</campaign>
-		<achievement_id>10147</achievement_id>
-		<hide_upcoming>1</hide_upcoming>
-		<hide_news>1</hide_news>
-		<priority>-42</priority>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
-		<end_duration>40320</end_duration> <!-- 28 days -->
-	</event>
 
 	<!-- Event 148: ComDev Goblin - Beetleton Bunker -->
 	<event>
@@ -738,11 +719,29 @@
 		<end_duration>40320</end_duration> <!-- 28 days -->
 	</event>
 
+	<!-- Event 149: ComDev Dragon - The Void Plane -->
+	<event>
+		<id>9149</id>
+		<name>Alyel Back in Time</name>
+		<desc>A time-limited campaign in The Void Plane! Go with Alyel back in time.</desc>
+		<portrait>Portrait_RighteousBerserker</portrait>
+		<banner_prefab>event_024_banner</banner_prefab>
+		<bundle>92</bundle>
+		<type>1</type>
+		<campaign>10149</campaign>
+		<achievement_id>10149</achievement_id>
+		<hide_upcoming>1</hide_upcoming>
+		<hide_news>1</hide_news>
+		<priority>-42</priority>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
+		<end_duration>40320</end_duration> <!-- 28 days -->
+	</event>
+
 	<!-- |||||||||||||||||||||||||||||||||||||||||||| -->
 	<!-- Global Timeline 2x Gold Events ID 9501-10000 -->
 	<!-- |||||||||||||||||||||||||||||||||||||||||||| -->
 
-	<!-- Event 147: ComDev Frog - Pharos Temple -->
+	<!-- Event 149: ComDev Dragon - The Void Plane -->
 	<event>
 		<id>9501</id>
 		<name>Double Bounties Gold!</name>
@@ -753,7 +752,7 @@
 		<!-- <mission_gold_multiplier>2</mission_gold_multiplier> -->
 		<pvp_gold_multiplier>2</pvp_gold_multiplier>
 		<priority>600</priority>
-		<start_time>1791997200</start_time> <!-- Wednesday, 14 October 2026 -->
+		<start_time>1796835600</start_time> <!-- Wednesday, 09 December 2026 -->
 		<end_duration>1440</end_duration> <!-- 1 Day -->
 		<hide_upcoming>1</hide_upcoming>
 	</event>
@@ -767,7 +766,7 @@
 		<mission_gold_multiplier>2</mission_gold_multiplier>
 		<!-- <pvp_gold_multiplier>2</pvp_gold_multiplier> -->
 		<priority>600</priority>
-		<start_time>1793811600</start_time> <!-- Wednesday, 04 November 2026 -->
+		<start_time>1798650000</start_time> <!-- Wednesday, 30 December 2026 -->
 		<end_duration>1440</end_duration> <!-- 1 Day -->
 		<hide_upcoming>1</hide_upcoming>
 	</event>
@@ -844,23 +843,6 @@
 
 	<!-- 11001-: Old events removed. See old versions for archive. -->
 
-	<!-- Event 147: ComDev Frog - Pharos Temple -->
-	<event>
-		<id>11147</id>
-		<name>Frog Reward Box</name>
-		<desc>Use Arena Coins to pull a random ^c0DFFDual Epic^cFFFF Frog card from Reward Set or an Arena Trophy! Each pull also grants ^cE7FFDodo Stones^cFFFF!</desc>
-		<asset_prefab>frog_arena_box</asset_prefab>
-		<asset_bundle>76</asset_bundle>
-		<banner_prefab>generic_chance_Banner</banner_prefab>
-		<bundle>15</bundle>
-		<hide_upcoming>1</hide_upcoming>
-		<hide_news>1</hide_news>
-		<priority>-40</priority>
-		<event_box>65445</event_box>
-		<start_time>1791478800</start_time> <!-- Thursday, 08 October 2026 -->
-		<end_duration>40320</end_duration> <!-- 28 days -->
-	</event>
-
 	<!-- Event 148: ComDev Goblin - Beetleton Bunker -->
 	<event>
 		<id>11148</id>
@@ -875,6 +857,23 @@
 		<priority>-40</priority>
 		<event_box>65510</event_box>
 		<start_time>1793898000</start_time> <!-- Thursday, 05 November 2026 -->
+		<end_duration>40320</end_duration> <!-- 28 days -->
+	</event>
+
+	<!-- Event 149: ComDev Dragon - The Void Plane -->
+	<event>
+		<id>11149</id>
+		<name>Dragon Reward Box</name>
+		<desc>Use Arena Coins to pull a random ^c0DFFDual Epic^cFFFF Dragon card from Reward Set or an Arena Trophy! Each pull also grants ^cE7FFRasako Stones^cFFFF!</desc>
+		<asset_prefab>dragon_arena_box</asset_prefab>
+		<asset_bundle>76</asset_bundle>
+		<banner_prefab>generic_chance_Banner</banner_prefab>
+		<bundle>15</bundle>
+		<hide_upcoming>1</hide_upcoming>
+		<hide_news>1</hide_news>
+		<priority>-40</priority>
+		<event_box>65491</event_box>
+		<start_time>1796317200</start_time> <!-- Thursday, 03 December 2026 -->
 		<end_duration>40320</end_duration> <!-- 28 days -->
 	</event>
 

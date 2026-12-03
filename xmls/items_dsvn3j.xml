@@ -68,7 +68,7 @@
 		<icon>arena_coin</icon>
 		<bundle>58</bundle>
 		<desc>A currency earned in the Arena and spent on Arena Chests in the Store. Inventory is capped at 4000 Arena Coins.</desc>
-		<quantity_cap>4000</quantity_cap>
+		<quantity_cap>40000</quantity_cap>
 		<usable>0</usable>
 	</item>
 	<item>
@@ -151,7 +151,7 @@
 		<type>2</type>
 		<rarity>4</rarity>
 		<desc>Collect three Trophies to craft a Double Legendary Reward Pack!</desc>
-		<quantity_cap>50</quantity_cap>
+		<quantity_cap>500</quantity_cap>
 		<consume>3</consume>
 		<give_pack>45</give_pack>
 	</item>
@@ -3987,35 +3987,64 @@
 			<item id="28261" quantity="1"/> <!-- Aether -->
 		</choice>
 		<choice id="2">
-			<item id="28262" quantity="1"/> <!-- Chaos -->
+			<item id="28264" quantity="1"/> <!-- Chaos -->
 		</choice>
 		<choice id="3">
-			<item id="28265" quantity="1"/> <!-- Wyld -->
+			<item id="28267" quantity="1"/> <!-- Wyld -->
 		</choice>
 	</item>
 
 	<!-- Flasks within Super Flask -->
 	<item>
 		<id>28261</id> <!-- Note ID numbering convention for flask within flask -->
-		<name>Rhynio, Yaritza, Kattoraki Insect Flask</name>
+		<name>Aether Insect Flask</name>
 		<icon>Lava_Vial</icon>
 		<bundle>17</bundle>
-		<desc>Consume to get your choice of Rhynio, Yaritza, Kattoraki Stones; OR revert</desc>
+		<desc>A flask of flasks containing all previous Aether Insect Reward Champion Stones</desc>
 		<choice id="1">
 			<item id="28260" quantity="1"/> <!-- Go back and choose again -->
 		</choice>
 		<choice id="2">
-			<item id="104008" quantity="1"/> <!-- Rhynio -->
+			<item id="28262" quantity="1"/> <!-- Aether 1D -->
 		</choice>
 		<choice id="3">
-			<item id="104060" quantity="1"/> <!-- Yaritza -->
-		</choice>
-		<choice id="4">
-			<item id="105640" quantity="1"/> <!-- Kattoraki -->
+			<item id="28263" quantity="1"/> <!-- Aether 2D and 3D -->
 		</choice>
 	</item>
+		<item>
+			<id>28262</id> <!-- Note ID numbering convention for flask within flask -->
+			<name>Rhynio, Kattoraki Insect Flask</name>
+			<icon>Lava_Vial</icon>
+			<bundle>17</bundle>
+			<desc>Consume to get your choice of Rhynio, Kattoraki Stones; OR revert</desc>
+			<choice id="1">
+				<item id="28260" quantity="1"/> <!-- Go back and choose again -->
+			</choice>
+			<choice id="2">
+				<item id="104008" quantity="1"/> <!-- Rhynio -->
+			</choice>
+			<choice id="3">
+				<item id="105640" quantity="1"/> <!-- Kattoraki -->
+			</choice>
+		</item>
+		<item>
+			<id>28263</id> <!-- Note ID numbering convention for flask within flask -->
+			<name>Yaritza, Cicada Insect Flask</name>
+			<icon>Lava_Vial</icon>
+			<bundle>17</bundle>
+			<desc>Consume to get your choice of Yaritza, Cicada Stones; OR revert</desc>
+			<choice id="1">
+				<item id="28260" quantity="1"/> <!-- Go back and choose again -->
+			</choice>
+			<choice id="2">
+				<item id="104060" quantity="1"/> <!-- Yaritza -->
+			</choice>
+			<choice id="3">
+				<item id="104111" quantity="1"/> <!-- Cicada -->
+			</choice>
+		</item>
 	<item>
-		<id>28262</id> <!-- Note ID numbering convention for flask within flask -->
+		<id>28264</id> <!-- Note ID numbering convention for flask within flask -->
 		<name>Chaos Insect Flask</name>
 		<icon>Lava_Vial</icon>
 		<bundle>17</bundle>
@@ -4024,14 +4053,14 @@
 			<item id="28260" quantity="1"/> <!-- Go back and choose again -->
 		</choice>
 		<choice id="2">
-			<item id="28263" quantity="1"/> <!-- Chaos 1D -->
+			<item id="28265" quantity="1"/> <!-- Chaos 1D -->
 		</choice>
 		<choice id="3">
-			<item id="28264" quantity="1"/> <!-- Chaos 2D and 4D -->
+			<item id="28266" quantity="1"/> <!-- Chaos 2D and 4D -->
 		</choice>
 	</item>
 		<item>
-			<id>28263</id> <!-- Note ID numbering convention for flask within flask -->
+			<id>28265</id> <!-- Note ID numbering convention for flask within flask -->
 			<name>Formos, Ecyxigua Insect Flask</name>
 			<icon>Lava_Vial</icon>
 			<bundle>17</bundle>
@@ -4047,7 +4076,7 @@
 			</choice>
 		</item>
 		<item>
-			<id>28264</id> <!-- Note ID numbering convention for flask within flask -->
+			<id>28266</id> <!-- Note ID numbering convention for flask within flask -->
 			<name>Mothmo, Aculeatus Insect Flask</name>
 			<icon>Lava_Vial</icon>
 			<bundle>17</bundle>
@@ -4063,7 +4092,7 @@
 			</choice>
 		</item>
 	<item>
-		<id>28265</id> <!-- Note ID numbering convention for flask within flask -->
+		<id>28267</id> <!-- Note ID numbering convention for flask within flask -->
 		<name>Wyld Insect Flask</name>
 		<icon>Lava_Vial</icon>
 		<bundle>17</bundle>
@@ -4072,14 +4101,14 @@
 			<item id="28260" quantity="1"/> <!-- Go back and choose again -->
 		</choice>
 		<choice id="2">
-			<item id="28266" quantity="1"/> <!-- Agatha and Helvius -->
+			<item id="28268" quantity="1"/> <!-- Agatha and Helvius -->
 		</choice>
 		<choice id="3">
-			<item id="28267" quantity="1"/> <!-- Barfis and Valzombi -->
+			<item id="28269" quantity="1"/> <!-- Barfis and Valzombi -->
 		</choice>
 	</item>
 		<item>
-			<id>28266</id> <!-- Note ID numbering convention for flask within flask -->
+			<id>28268</id> <!-- Note ID numbering convention for flask within flask -->
 			<name>Agatha, Helvius Insect Flask</name>
 			<icon>Lava_Vial</icon>
 			<bundle>17</bundle>
@@ -4095,7 +4124,7 @@
 			</choice>
 		</item>
 		<item>
-			<id>28267</id> <!-- Note ID numbering convention for flask within flask -->
+			<id>28269</id> <!-- Note ID numbering convention for flask within flask -->
 			<name>Barfis, Valzombi Insect Flask</name>
 			<icon>Lava_Vial</icon>
 			<bundle>17</bundle>
@@ -4516,6 +4545,7 @@
 		<desc>This crystalline orb thrums with raw energy. Combine with Heaven Feather to summon Infinity!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1805994000</decay_time> <!-- Thursday, 25 March 2027 -->
 	</item>
 	<item>
 		<id>3051</id>
@@ -4525,6 +4555,7 @@
 		<desc>Combine this feather with Infinity's Spellstone to summon Infinity!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1805994000</decay_time> <!-- Thursday, 25 March 2027 -->
 	</item>
 
 	<!-- April Fools -->
@@ -4556,6 +4587,7 @@
 		<desc>Combine this Dragon Breath with Zhulong's Spellstone to summon Zhulong!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1803574800</decay_time> <!-- Thursday, 25 February 2027 -->
 	</item>
 	<item>
 		<id>3055</id>
@@ -4565,6 +4597,7 @@
 		<desc>Beneath the Spellstone's shell, you can feel something stirring inside it. Combine with Dragon Breath Essence to summon Zhulong!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1803574800</decay_time> <!-- Thursday, 25 February 2027 -->
 	</item>
 
 	<!-- Event 26 Insect -->
@@ -4585,6 +4618,7 @@
 		<desc>Combine this honeycomb cluster with Dune Hopper's Spellstone to earn a new card!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1801155600</decay_time> <!-- Thursday, 28 January 2027 -->
 	</item>
 	<item>
 		<id>3058</id>
@@ -4594,6 +4628,7 @@
 		<desc>This larva was crystallized within the walls of Beetleton Bunker. Combine with Cluster to summon Dune Hopper!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1801155600</decay_time> <!-- Thursday, 28 January 2027 -->
 	</item>
 
 	<!-- Event 28 Seafolk -->
@@ -4615,6 +4650,7 @@
 		<desc>Combine this Temple Crystal with Pharite Snapjaw's Spellstone to earn a new card!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 	<item>
 		<id>3061</id>
@@ -4624,6 +4660,7 @@
 		<desc>This fish egg seems to have a creature inside it. Combine with Temple Crystal to summon Pharite Snapjaw!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 30 Mecha -->
@@ -4646,6 +4683,7 @@
 		<desc>The metallic fragment glows with a different energy than average fireshards. Combine with Cog Spellstone to summon Vali, the Thunderer!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4656,6 +4694,7 @@
 		<desc>This cog has some kind of creature in it. Combine with Metallic Fireshard to summon Vali, the Thunderer!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 32 Avian -->
@@ -4678,6 +4717,7 @@
 		<desc>It's a feather from a legendary bird that only appears at Dawn. Combine with Spiky Egg to summon Eos!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4688,6 +4728,7 @@
 		<desc>You can hear something moving beneath the egg's spiky layer. Combine with Dawn Feather to summon Eos!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 34 Angel -->
@@ -4710,6 +4751,7 @@
 		<desc>The contents of this bottle are eternally bubbling, despite the glass being cool to the touch. Combine with Rimelight Crusader's Spellstone to summon Rimelight Crusader!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4720,6 +4762,7 @@
 		<desc>The frigid feather has been carefully preserved in eternal ice. Combine with Liquid Fire to summon Rimelight Crusader!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 36 Goblins -->
@@ -4742,6 +4785,7 @@
 		<desc>The goblins use this device to train dragons to obey them. Combine with Pinpin, Dragon Handler's Spellstone to summon Pinpin, Dragon Handler!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4752,6 +4796,7 @@
 		<desc>This dragon egg Spellstone houses the dragon Broodus and his master Pinpin. Combine with Goblin Gadget to summon Pinpin, Dragon Handler!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 38 Seafolk -->
@@ -4774,6 +4819,7 @@
 		<desc>This coconut is light, just a shell of a greater creature. Combine with Zind's Spellstone to summon Hunter Zind!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4784,6 +4830,7 @@
 		<desc>This fish egg Spellstone contains the essence of the great hunter Zind. Combine with Hollow Coconut to summon Hunter Zind!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 40 Frogs -->
@@ -4806,6 +4853,7 @@
 		<desc>Frogs who can stomach iron are said to grow steel skin. Combine with Stoneclad Toad's Spellstone to summon Stoneclad Toad!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4816,6 +4864,7 @@
 		<desc>This Dawnglow flower is heavily coveted by the Golden Crown Frogs. Combine with Raw Iron to summon Stoneclad Toad!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 42 Elemental -->
@@ -4838,6 +4887,7 @@
 		<desc>Elementals can absorb this volcanic rock to grow harder skin. Combine with Gem Harvester's Spellstone to summon Gem Harvester!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4848,6 +4898,7 @@
 		<desc>This Spellstone has a small lightning bug inside it. Combine with Obsidian to summon Gem Harvester!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 44 dragon -->
@@ -4870,6 +4921,7 @@
 		<desc>Mother Dragons from Tarragon have the hottest fiery breath. Combine with Ignus' Spellstone to summon Ignus!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4880,6 +4932,7 @@
 		<desc>A Spellstone with a baby dragonling cracking from its shell. Combine with Mother's Fire to summon Ignus!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 46 Angel -->
@@ -4902,6 +4955,7 @@
 		<desc>A feather plucked from an Avian so noble that he became an Angel. Combine with Habrok's Spellstone to summon Habrok, the Lance!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4912,6 +4966,7 @@
 		<desc>A Spellstone with a beating heart beneath the oddly-furred shell. Combine with Angel Hawk Feather to summon Habrok, the Lance!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 48 Seafolk -->
@@ -4934,6 +4989,7 @@
 		<desc>A key with the power to open a dark dimension. Combine with Messina's Spellstone to summon Messina's Choice!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -4944,6 +5000,7 @@
 		<desc>A Spellstone in the shape of a crumpled letter that has seen better days. Combine with Dark Gold Key to summon Messina's Choice!</desc>
 		<category>2</category>
 		<usable>0</usable>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<!-- Event 50 Insect -->
@@ -6857,6 +6914,7 @@
 		<desc>Unlocks the ability to craft the card Infinity!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1805994000</decay_time> <!-- Thursday, 25 March 2027 -->
 	</item>
 
 	<item>
@@ -6868,6 +6926,7 @@
 		<desc>Unlocks the ability to craft the card Zhulong!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1803574800</decay_time> <!-- Thursday, 25 February 2027 -->
 	</item>
 
 	<item>
@@ -6879,6 +6938,7 @@
 		<desc>Unlocks the ability to craft the card Dune Hopper!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1801155600</decay_time> <!-- Thursday, 28 January 2027 -->
 	</item>
 
 	<item>
@@ -6890,6 +6950,7 @@
 		<desc>Unlocks the ability to craft the card Pharite Snapjaw!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6901,6 +6962,7 @@
 		<desc>Unlocks the ability to craft the card Vali, the Thunderer!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6912,6 +6974,7 @@
 		<desc>Unlocks the ability to craft the card Eos!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6923,6 +6986,7 @@
 		<desc>Unlocks the ability to craft the card Rimelight Crusader!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6934,6 +6998,7 @@
 		<desc>Unlocks the ability to craft the card Pinpin, Dragon Handler!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6956,6 +7021,7 @@
 		<desc>Unlocks the ability to craft the card Hunter Zind!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6967,6 +7033,7 @@
 		<desc>Unlocks the ability to craft the card Stoneclad Toad!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6978,6 +7045,7 @@
 		<desc>Unlocks the ability to craft the card Gem Harvester!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -6989,6 +7057,7 @@
 		<desc>Unlocks the ability to craft the card Ignus!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -7000,6 +7069,7 @@
 		<desc>Unlocks the ability to craft the card Habrok, the Lance!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
@@ -7011,6 +7081,7 @@
 		<desc>Unlocks the ability to craft the card Messina's Choice!</desc>
 		<usable>0</usable>
 		<hidden>1</hidden>
+		<decay_time>1798736400</decay_time> <!-- Thursday, 31 December 2026 -->
 	</item>
 
 	<item>
